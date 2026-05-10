@@ -15,7 +15,7 @@ export default function Navbar() {
         },
         {
             path: "/plants",
-            section: "Plants",
+            section: "Plants type",
             icons: <IoMdArrowDropdown />
         },
         {
@@ -25,6 +25,7 @@ export default function Navbar() {
         {
             path: "/contact",
             section: "Contact",
+
         },
     ]
 
@@ -39,7 +40,7 @@ export default function Navbar() {
 
 
     return (
-        <div className='p-4  border-1 flex justify-between items-center'>
+        <div className='p-4 flex justify-between items-center'>
             <div className="logo flex justify-center items-center">
                 <img src={plant}
                     alt="plantLogo"
@@ -48,7 +49,7 @@ export default function Navbar() {
                 />
                 <h1 className='text-[28px] font-bold text-zinc-300 '>FloraVision.</h1>
             </div>
-            <div className='menu-links flex justify-between items-center gap-20'>
+            <div className='menu-links flex justify-between items-center gap-20 text-zinc-300'>
                 {navigationLinks.map((link, index) => {
                     return <div key={index} className='flex gap-2 items-center font-indie'>
                         <Link to={link.path}
@@ -57,7 +58,7 @@ export default function Navbar() {
                     </div>
                 })}
             </div>
-            <div className='icons flex items-center justify-center gap-10' >
+            <div className='icons flex items-center justify-center gap-10 text-zinc-300 text-2xl' >
                 {icons.map((v, k) => {
                     return <div key={k}
                         className='h-[26px] w-[26px] opacity-75'>{v.icon}</div>
